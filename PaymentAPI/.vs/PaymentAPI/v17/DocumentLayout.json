@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\all task\\PaymentAPI by Angular \u0026 Net Core API\\PaymentAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6911A68F-8179-4699-81B9-0E64E368A69E}|PaymentAPI\\PaymentAPI.csproj|d:\\all task\\paymentapi by angular \u0026 net core api\\paymentapi\\paymentapi\\controllers\\paymentdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6911A68F-8179-4699-81B9-0E64E368A69E}|PaymentAPI\\PaymentAPI.csproj|solutionrelative:paymentapi\\controllers\\paymentdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6911A68F-8179-4699-81B9-0E64E368A69E}|PaymentAPI\\PaymentAPI.csproj|d:\\all task\\paymentapi by angular \u0026 net core api\\paymentapi\\paymentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6911A68F-8179-4699-81B9-0E64E368A69E}|PaymentAPI\\PaymentAPI.csproj|solutionrelative:paymentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6911A68F-8179-4699-81B9-0E64E368A69E}|PaymentAPI\\PaymentAPI.csproj|d:\\all task\\paymentapi by angular \u0026 net core api\\paymentapi\\paymentapi\\models\\paymentdetailcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6911A68F-8179-4699-81B9-0E64E368A69E}|PaymentAPI\\PaymentAPI.csproj|solutionrelative:paymentapi\\models\\paymentdetailcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6911A68F-8179-4699-81B9-0E64E368A69E}|PaymentAPI\\PaymentAPI.csproj|d:\\all task\\paymentapi by angular \u0026 net core api\\paymentapi\\paymentapi\\models\\paymentdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6911A68F-8179-4699-81B9-0E64E368A69E}|PaymentAPI\\PaymentAPI.csproj|solutionrelative:paymentapi\\models\\paymentdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6911A68F-8179-4699-81B9-0E64E368A69E}|PaymentAPI\\PaymentAPI.csproj|d:\\all task\\paymentapi by angular \u0026 net core api\\paymentapi\\paymentapi\\migrations\\20251126220415_first migration by tm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6911A68F-8179-4699-81B9-0E64E368A69E}|PaymentAPI\\PaymentAPI.csproj|solutionrelative:paymentapi\\migrations\\20251126220415_first migration by tm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentDetailController.cs",
+              "DocumentMoniker": "D:\\all task\\PaymentAPI by Angular \u0026 Net Core API\\PaymentAPI\\PaymentAPI\\Controllers\\PaymentDetailController.cs",
+              "RelativeDocumentMoniker": "PaymentAPI\\Controllers\\PaymentDetailController.cs",
+              "ToolTip": "D:\\all task\\PaymentAPI by Angular \u0026 Net Core API\\PaymentAPI\\PaymentAPI\\Controllers\\PaymentDetailController.cs",
+              "RelativeToolTip": "PaymentAPI\\Controllers\\PaymentDetailController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T22:10:45.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251126220415_First Migration by TM.cs",
+              "DocumentMoniker": "D:\\all task\\PaymentAPI by Angular \u0026 Net Core API\\PaymentAPI\\PaymentAPI\\Migrations\\20251126220415_First Migration by TM.cs",
+              "RelativeDocumentMoniker": "PaymentAPI\\Migrations\\20251126220415_First Migration by TM.cs",
+              "ToolTip": "D:\\all task\\PaymentAPI by Angular \u0026 Net Core API\\PaymentAPI\\PaymentAPI\\Migrations\\20251126220415_First Migration by TM.cs",
+              "RelativeToolTip": "PaymentAPI\\Migrations\\20251126220415_First Migration by TM.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T22:04:16.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\all task\\PaymentAPI by Angular \u0026 Net Core API\\PaymentAPI\\PaymentAPI\\Program.cs",
+              "RelativeDocumentMoniker": "PaymentAPI\\Program.cs",
+              "ToolTip": "D:\\all task\\PaymentAPI by Angular \u0026 Net Core API\\PaymentAPI\\PaymentAPI\\Program.cs",
+              "RelativeToolTip": "PaymentAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T22:01:22.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PaymentDetail.cs",
+              "DocumentMoniker": "D:\\all task\\PaymentAPI by Angular \u0026 Net Core API\\PaymentAPI\\PaymentAPI\\Models\\PaymentDetail.cs",
+              "RelativeDocumentMoniker": "PaymentAPI\\Models\\PaymentDetail.cs",
+              "ToolTip": "D:\\all task\\PaymentAPI by Angular \u0026 Net Core API\\PaymentAPI\\PaymentAPI\\Models\\PaymentDetail.cs",
+              "RelativeToolTip": "PaymentAPI\\Models\\PaymentDetail.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T21:58:20.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentDetailContext.cs",
+              "DocumentMoniker": "D:\\all task\\PaymentAPI by Angular \u0026 Net Core API\\PaymentAPI\\PaymentAPI\\Models\\PaymentDetailContext.cs",
+              "RelativeDocumentMoniker": "PaymentAPI\\Models\\PaymentDetailContext.cs",
+              "ToolTip": "D:\\all task\\PaymentAPI by Angular \u0026 Net Core API\\PaymentAPI\\PaymentAPI\\Models\\PaymentDetailContext.cs",
+              "RelativeToolTip": "PaymentAPI\\Models\\PaymentDetailContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T21:50:55.381Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
